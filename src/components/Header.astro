@@ -1,0 +1,31 @@
+---
+import astroLogo from '../assets/astro.svg';
+import background from '../assets/background.svg';
+import LogoSvg from "../icons/logoM.svg";
+import { Image } from 'astro:assets';
+import profilePic from "../assets/fotoM.jpeg"
+---
+
+<header id="container" class="bg-gradient-to-r from-green-600 via-green-400 to-green-700 text-white/80 py-12 px-6 relative">
+  <div id="hero" class="flex flex-col md:flex-row items-center gap-8 max-w-5xl mx-auto">
+    
+    <!-- Foto de perfil -->
+    <div class="flex-shrink-0">
+      <img 
+        src={profilePic.src} 
+        alt="Foto de perfil" 
+        class="w-48 h-48 rounded-full border-4 shadow-lg object-cover" 
+      />
+    </div>
+
+    <!-- Información personal -->
+    <div class="text-center md:text-left">
+      <h1 class="text-4xl font-bold mb-2">Marlon Santiago  Guerrero</h1>
+      <h2 class="text-xl font-light mb-4">Estudiante Ingeniería</h2>
+      <p class="max-w-xl text-lg">
+        Apasionado por el desarrollo de robots y componentes electronicos.
+      </p>
+    </div>
+  </div>
+
+  

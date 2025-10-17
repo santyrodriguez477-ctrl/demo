@@ -1,0 +1,84 @@
+{
+  "basics": {
+    "name": "Marlon Santiago",
+    "label": null,
+    "image": "",
+    "email": "Santyrodriguez477@gmail.com",
+    "phone": "+57 3147088345 ",
+    "url": null,
+    "summary": "Apasionado por la tecnología y el desarrollo de robots ",
+    "location": {
+      "address": "calle 10 #25-30",
+      "postalCode": "520001",
+      "city": "Pasto",
+      "countryCode": "ES",
+      "region": "Nariño"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": null,
+        "url": "no dispone de LinkedIn"
+      },
+      {
+        "network": "GitHub",
+        "username": "marlonsantiago",
+        "url": "https://github.com/santyrodriguez477-ctrl"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Tech Solutions",
+      "position": "Asistente de desarrollo",
+      "url": null,
+      "startDate": "2021-01-01",
+      "endDate": "2022-12-31",
+      "summary": "apoyo en proyectos de desarrollo de sofware y pruebas de aplicaciones internas",
+      "highlights": [
+        "",
+        "Colaboración con el equipo para mejorar la eficiencia en la gestión documental"
+      ]
+    },
+    {
+      "name": "SoftDev",
+      "position": "Junior Frontend Developer",
+      "url": "https://softdev.com",
+      "startDate": "2023",
+      "endDate": null,
+      "summary": "Desarrollo de interfaces web y aprendizaje práctico de bases de datos SQL. Participación en proyectos académicos y personales aplicando conceptos de frontend y backend básico",
+      "highlights": [
+        "Conexión de aplicaciones con bases de datos SQL para almacenamiento y consulta de información",
+        "Creación de páginas web interactivas usando HTML y CSS"
+      ]
+    }
+  ],
+  "volunteer": [
+    {
+      "organization": "Code4Good",
+      "position": "Mentor",
+      "url": "https://code4good.org/",
+      "startDate": "2020-01-01",
+      "endDate": "2021-12-01",
+      "summary": "Mentoría a jóvenes desarrolladores en proyectos sociales.",
+      "highlights": [
+        "Organización de talleres"
+      ]
+    }
+  ],
+"education": [
+  {
+    "institution": "Corporación Universitaria Autónoma de Nariño",
+    "url": "https://www.aunar.edu.co/",
+    "area": "Ingeniería Informática",
+    "studyType": "7 semestre",
+    "startDate": "2022",
+    "endDate": null,
+    "score": "6.5",
+    "courses": [
+      "Programación basico"
+    ]
+  }
+]
+
+}

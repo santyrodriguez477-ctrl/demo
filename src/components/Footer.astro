@@ -1,0 +1,40 @@
+---
+import LogoSvg from "../icons/logoM.svg";
+import GithubIcon from "../icons/github.svg";
+import LinkedinIcon from "../icons/linkedin.svg";
+import EmailIcon from "../icons/email.svg";
+---
+
+<footer class="mx-auto w-full max-w-[1392px] px-4 bg-gradient-to-r from-green-600 via-green-400 to-green-700 py-6">
+  <div class="flex justify-between items-center text-white">
+    <!-- Lado izquierdo con logo y texto -->
+    <div class="flex flex-row gap-x-3 justify-center items-center">
+      <LogoSvg class="w-16 h-16" />
+      <div>
+        <p class="font-semibold text-xl flex flex-row gap-x-2">
+          Marlon Santiago
+          <span class="rounded bg-yellow-400 text-green-900 text-xl px-2">2025</span>
+        </p>
+        <span class="uppercase font-light text-gray-200">
+          © Todos los derechos reservados
+        </span>
+      </div>
+    </div>
+
+     <!-- Lado derecho con íconos -->
+    <div class="flex flex-col items-end">
+      <h5 class="text-lg font-bold uppercase">Contactos</h5>
+      <div class="flex gap-4 mt-2">
+        <a href="https://github.com/" target="_blank" aria-label="GitHub">
+          <GithubIcon class="w-6 h-6 hover:text-pink-400 transition" />
+        </a>
+        <a href="https://linkedin.com/" target="_blank" aria-label="LinkedIn">
+          <LinkedinIcon class="w-6 h-6 hover:text-pink-400 transition" />
+        </a>
+        <a href="mailto:correo@ejemplo.com" aria-label="Email">
+          <EmailIcon class="w-6 h-6 hover:text-pink-400 transition" />
+        </a>
+      </div>
+    </div>
+  </div>
+</footer>

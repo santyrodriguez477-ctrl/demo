@@ -1,0 +1,51 @@
+---
+import Layout from '../layouts/Layout.astro';
+import cv from "../cv.json";
+---
+
+<Layout title={cv.basics.name + " - CV"}>
+<main class="max-w-3xl mx-auto p-6 bg-white/40 dark:bg-gray-800/80 rounded-lg shadow-md transition-colors duration-500">
+    <!-- Cabecera con nombre y etiqueta -->
+    <section class="flex flex-col items-center mb-10">
+      <h1 class="text-4xl font-extrabold text-green-700 dark:text-green-400 mb-2">{cv.basics.name}</h1>
+      <h2 class="text-xl text-gray-700 dark:text-gray-300 mb-4">{cv.basics.label}</h2>
+      <div class="flex gap-6 text-center">
+        <div class="bg-green-100/60 dark:bg-green-900/60 px-4 py-2 rounded shadow">
+          <span class="font-semibold">Email:</span>
+          <a href={`mailto:${cv.basics.email}`} class="text-green-700 dark:text-green-300">{cv.basics.email}</a>
+        </div>
+        <div class="bg-green-100/60 dark:bg-green-900/60 px-4 py-2 rounded shadow">
+          <span class="font-semibold">Teléfono:</span> {cv.basics.phone}
+        </div>
+        <div class="bg-green-100/60 dark:bg-green-900/60 px-4 py-2 rounded shadow">
+          <a href={cv.basics.url} target="_blank" class="text-green-700 dark:text-green-300">{cv.basics.url}</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experiencia y Educación en cuadrícula -->
+    <section class="grid md:grid-cols-2 gap-8">
+      <div>
+        <h2 class="text-2xl font-bold text-green-700 dark:text-green-400 mb-4">Experiencia</h2>
+        {cv.work.map(job => (
+          <div class="mb-6 p-5 bg-white/40 dark:bg-gray-800/80 rounded-lg shadow border-l-4 border-green-600">
+            <h3 class="font-bold">{job.position} <span class="text-green-600">- {job.name}</span></h3>
+            <p class="text-sm text-gray-500 dark:text-gray-400 mb-2"><strong>{job.startDate} - {job.endDate || "Actual"}</strong></p>
+            <p>{job.summary}</p>
+          </div>
+        ))}
+      </div>
+      <div>
+        <h2 class="text-2xl font-bold text-purple-700 dark:text-purple-400 mb-4">Educación</h2>
+        {cv.education.map(edu => (
+          <div class="mb-6 p-5 bg-white/40 dark:bg-gray-800/80 rounded-lg shadow border-l-4 border-purple-600">
+            <h3 class="font-bold">{edu.studyType} <span class="text-purple-600">- {edu.institution}</span></h3>
+            <p class="text-sm text-gray-500 dark:text-gray-400 mb-2"><strong>{edu.startDate} - {edu.endDate || "Actual"}</strong></p>
+            <p>{edu.area}</p>
+          </div>
+        ))}
+      </div>
+    </section>
+  </main>
+</Layout>
+
